@@ -1,0 +1,183 @@
+
+.language-switch {
+  display:inline-flex; align-items:center; justify-content:center; gap:6px;
+  min-height:34px; padding:0 12px; border:1px solid rgba(255,255,255,.55);
+  border-radius:999px; color:#fff; font-size:12px; font-weight:900;
+  text-decoration:none; white-space:nowrap; transition:background .2s ease, transform .2s ease;
+}
+.language-switch:hover { background:rgba(255,255,255,.16); transform:translateY(-1px); }
+.language-switch-code { font-size:11px; opacity:.82; }
+
+
+#home .hero-picture { position:absolute; inset:0; z-index:1; display:block; width:100%; height:100%; overflow:hidden; }
+#home .hero-picture img { position:absolute; inset:0; display:block; width:100%; height:100%; max-width:none; object-fit:cover !important; object-position:center; padding:0 !important; }
+#home .hero-slide::before { z-index:0; }
+#home .hero-slide > .hero-shade { z-index:2; }
+#home .hero-slide > div:not(.hero-shade) { z-index:3; }
+
+
+#iceProductShowcase { isolation:isolate; overflow:visible; }
+#iceProductShowcase .ice { max-width:72%; transition:transform .65s cubic-bezier(.2,.8,.2,1), width .65s ease, opacity .35s ease; }
+#iceProductShowcase[data-active-category="لبنیات"] .ice,
+#iceProductShowcase[data-active-category="نوشیدنی"] .ice { width:42%; height:82%; bottom:6%; object-position:center bottom; }
+#iceProductShowcase[data-active-category="لبنیات"] .ice1 { left:27%; transform:translateX(-50%) rotate(-13deg) scale(.93); z-index:2; }
+#iceProductShowcase[data-active-category="لبنیات"] .ice2 { left:42%; transform:translateX(-50%) rotate(-5deg) scale(1.04); z-index:4; }
+#iceProductShowcase[data-active-category="لبنیات"] .ice3 { left:59%; transform:translateX(-50%) rotate(6deg) scale(1.02); z-index:3; }
+#iceProductShowcase[data-active-category="لبنیات"] .ice4 { left:74%; transform:translateX(-50%) rotate(14deg) scale(.92); z-index:1; }
+#iceProductShowcase[data-active-category="نوشیدنی"] .ice1 { left:27%; transform:translateX(-50%) rotate(-13deg) scale(.95); z-index:2; }
+#iceProductShowcase[data-active-category="نوشیدنی"] .ice2 { left:42%; transform:translateX(-50%) rotate(-5deg) scale(1.04); z-index:4; }
+#iceProductShowcase[data-active-category="نوشیدنی"] .ice3 { left:59%; transform:translateX(-50%) rotate(6deg) scale(1.02); z-index:3; }
+#iceProductShowcase[data-active-category="نوشیدنی"] .ice4 { left:74%; transform:translateX(-50%) rotate(14deg) scale(.95); z-index:1; }
+
+
+#recipeTabs { position:relative; isolation:isolate; }
+.recipe-tab-indicator {
+  position:absolute; z-index:0; top:0; left:0; display:block; width:78px; height:78px;
+  border:2px solid rgba(255,255,255,.9); border-radius:50%;
+  box-shadow:0 0 0 5px rgba(255,255,255,.14), 0 12px 26px rgba(45,24,10,.2);
+  pointer-events:none; opacity:0; transform:translate3d(0,0,0);
+  transition:transform .72s cubic-bezier(.2,.8,.2,1), opacity .25s ease;
+}
+.recipe-tab-indicator.is-ready { opacity:1; }
+#recipeTabs .recipe-tab { position:relative; z-index:1; }
+#recipeTabs .recipe-tab.active .recipe-tab-image { border-color:transparent; background:rgba(255,255,255,.1); box-shadow:none; transform:scale(1.02); }
+
+
+.mihan-newsletter { display:block; margin-inline:auto; }
+html, body { max-width:100%; overflow-x:clip; }
+body { min-width:320px; }
+img, video, canvas, svg { max-width:100%; }
+.container-wide { width:min(1180px, calc(100% - 32px)); }
+main, footer { max-width:100%; }
+@media (max-width:767px) {
+  #home { min-height:560px; height:100svh; }
+  #home .hero-picture img { object-position:center center; }
+  #iceProductShowcase { width:min(100%,390px); }
+  #iceProductShowcase[data-active-category="لبنیات"] .ice,
+  #iceProductShowcase[data-active-category="نوشیدنی"] .ice { width:43%; }
+  .language-switch { min-height:32px; padding:0 9px; font-size:11px; }
+  .container-wide { width:calc(100% - 28px); }
+}
+
+
+.en-page { direction:ltr; font-family:Inter,Arial,Helvetica,sans-serif; }
+.en-page .text-right { text-align:left; }
+.en-page #mirex-world .mirex-heading { direction:ltr !important; text-align:left; }
+.en-page .mih-hero-content { direction:ltr !important; right:auto; left:clamp(24px,6vw,110px); text-align:left; }
+.en-page .recipe-visual-label { right:auto; left:3%; }
+.en-page .mihan-footer-columns > div { align-items:flex-start; text-align:left; }
+.en-page .footer-contact-col .footer-contact-item { direction:ltr; text-align:left; }
+.en-page .mihan-footer-bottom { direction:ltr; }
+.en-page .icecream-section .lg\:text-right { text-align:left; }
+.en-page .language-switch { direction:ltr; }
+@media (max-width:767px) {
+  .en-page .mih-hero-content { left:15px; right:15px; text-align:center; }
+  .en-page .mih-hero-content h1 { text-align:center; }
+  .en-page .mih-hero-content .mih-hero-link { margin-inline:auto; }
+}
+
+
+
+.language-switch { display:none !important; }
+@media (min-width:1024px) {
+  .language-switch { display:inline-flex !important; }
+}
+
+
+#cercle .award-wheel {
+  animation: awardOrbit 38s linear infinite !important;
+  transform-origin:center;
+  flex:0 1 520px;
+}
+#cercle .award-center {
+  animation: awardCounter 38s linear infinite !important;
+  transform-origin:center;
+}
+#cercle .award { object-fit:contain; }
+@keyframes awardOrbit { to { transform:rotate(360deg); } }
+@keyframes awardCounter { to { transform:rotate(-360deg); } }
+
+
+#recipeTabs .recipe-tab-indicator { display:none !important; }
+#recipeTabs .recipe-tab,
+#recipeTabs .recipe-tab.active,
+#recipeTabs .recipe-tab:hover {
+  box-shadow:none !important;
+  outline:none !important;
+}
+#recipeTabs .recipe-tab:focus,
+#recipeTabs .recipe-tab:focus-visible {
+  outline:2px solid rgba(255,255,255,.55);
+  outline-offset:3px;
+}
+#recipeTabs .recipe-tab.active .recipe-tab-image {
+  border:0 !important;
+  box-shadow:none !important;
+}
+
+
+#brandOrbit {
+  width:min(94vw,590px);
+  max-width:100%;
+  overflow:visible;
+}
+#brandOrbit.in-view .brand-node,
+#brandOrbit .brand-node {
+  opacity:1 !important;
+  animation: nodeFloat 4s ease-in-out infinite alternate !important;
+}
+#brandOrbit .brand-node:nth-child(odd) { animation-delay:-1.7s !important; }
+#brandOrbit .brand-core { transform:translate(-50%,-50%) scale(1) !important; }
+@keyframes nodeFloat {
+  from { translate:0 -3px; }
+  to { translate:0 4px; }
+}
+
+
+#distribution .globe-panel {
+  width:100%;
+  min-width:0;
+  min-height:300px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+}
+#globeCanvas {
+  display:block;
+  position:relative;
+  width:100%;
+  height:clamp(300px, 42vw, 460px);
+  min-height:300px;
+  overflow:hidden;
+}
+#globeCanvas canvas {
+  display:block;
+  width:100% !important;
+  height:100% !important;
+  max-width:100%;
+  touch-action:pan-y;
+}
+#distribution .grid { min-width:0; }
+#distribution .grid > * { min-width:0; }
+@media (max-width:767px) {
+  #cercle .container-wide { grid-template-columns:minmax(0,1fr); }
+  #cercle .award-wheel { width:min(88vw,420px); }
+  #brands .brand-orbit { width:min(94vw,440px); margin-top:28px; }
+  #brands .brand-node { width:16%; min-width:0; font-size:clamp(8px,2.1vw,12px); }
+  #brands .brand-core { width:28%; }
+  #distribution .globe-panel { min-height:290px; }
+  #globeCanvas { height: min(92vw,390px); min-height:290px; }
+  #distribution .city-list { max-height:360px; padding-inline:14px; }
+}
+@media (prefers-reduced-motion: reduce) {
+ 
+  #cercle .award-wheel, #cercle .award-center,
+  #brandOrbit .brand-node { animation-duration:38s !important; }
+}
+
+#recipeTabs .recipe-tab.active {
+  border:2px solid rgba(255,255,255,.4) !important;
+  transform:none !important;
+  background:transparent !important;
+}

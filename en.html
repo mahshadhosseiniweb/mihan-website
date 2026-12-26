@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+
+<html dir="ltr" lang="en">
+<head>
+<meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="An educational recreation of the Mihan website, built with Tailwind CSS and JavaScript." name="description"/>
+<title>Mihan | The Memorable Taste of Life</title>
+<link href="https://cdn.jsdelivr.net/npm/swiper@11.2.10/swiper-bundle.min.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="./assets/css/output.css" rel="stylesheet"/>
+<link href="./assets/css/overrides.css" rel="stylesheet"/>
+<link href="./assets/css/finishing-touches.css" rel="stylesheet"/>
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+<body class="bg-white text-slate-800 en-page">
+<header class="fixed inset-x-2 z-50 md:inset-x-4 md: top-4 md:px-6">
+<nav class="container-wide blue-gradient menu-shadow flex h-[48px] items-center justify-between rounded-full px-3 text-white sm:px-5 md:h-[65px] md:px-9">
+<div class="flex shrink-0">
+<button aria-label="Menu" class="flex items-center gap-2 rounded-full p-1 hover:bg-white/15" id="menuToggle"><svg class="h-7 w-7" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2" viewbox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"></path></svg><span class="hidden font-extrabold lg:inline"> Product Categories</span></button>
+</div>
+<div class="hidden lg:flex items-center gap-5 text-sm font-extrabold"><a class="rounded-full p-1 hover:bg-white/15" href="#home">Home</a><a class="rounded-full p-1 hover:bg-white/15" href="#about">Products </a><a class="rounded-full p-1 hover:bg-white/15" href="#awards">Mihan Magazine</a><a class="rounded-full p-1 hover:bg-white/15" href="#products"></a>
+</div>
+<a aria-label="Home" class="flex items-center gap-2" href="#home">
+<img alt="Mihan Logo" class="grid h-11 w-[82px] place-items-center md:h-12 md:w-[94px]" src="assets/images/mihan-logo.3h4xrpyvka6ut.webp"/>
+</a>
+<a class="hidden lg:flex items-center gap-5 text-sm rounded-full p-1 hover:bg-white/15" href="#brands">Cooking with Mihan</a><a class="hidden lg:flex items-center gap-5 text-sm rounded-full p-1 hover:bg-white/15" href="#recipes">About Us</a> <a class="hidden lg:flex items-center gap-5 text-sm rounded-full p-1 hover:bg-white/15" href="#recipes">Contact Us</a>
+<div class="flex items-center gap-1 md:gap:2">
+<button aria-label="Search" class="flex rounded-full p-2 hover:bg-white/15 md: justify-start" id="searchToggle" title="Search"><svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.2"></circle><path d="m16.2 16.2 5 5"></path></svg></button>
+<button aria-label="Location" class="hidden rounded-full p-2 hover:bg-white/15 lg:flex" id="location" title="Location"><svg class="size-6" fill="none" stroke="currentColor" stroke-width="1.5" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M15 10.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1 1 15 0Z" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg> </button>
+<button aria-label="Email" class="hidden rounded-full p-2 hover:bg-white/15 lg:flex" id="email" title="Email"><svg class="size-6" fill="none" stroke="currentColor" stroke-width="1.5" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg></button>
+<button aria-label="Phone" class="hidden rounded-full p-2 hover:bg-white/15 lg:flex" id="phon" title="Phone"><svg class="size-6" fill="none" stroke="currentColor" stroke-width="1.5" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 0 0 2.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 0 1-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 0 0-1.091-.852H4.5A2.25 2.25 0 0 0 2.25 4.5v2.25Z" stroke-linecap="round" stroke-linejoin="round"></path> </svg></button>
+<a aria-label="Switch to Persian" class="language-switch" href="./index.html"><span class="language-switch-code">FA</span><span>Persian</span></a>
+</div></nav>
+<div class="container-wide mt-3 hidden rounded-2xl bg-white p-3 shadow-xl" id="searchPanel"><div class="flex gap-2"><input class="min-w-0 flex-1 rounded-xl border border-slate-200 px-4 py-3 outline-none focus:border-blue-500" id="siteSearch" placeholder="Search for a product..." type="search"/><button class="rounded-xl bg-blue-600 px-5 font-bold text-white" id="searchSubmit">Search</button></div></div>
+<div class="container-wide mt-3 hidden rounded-3xl bg-white p-4 text-slate-800 shadow-xl" id="mobileMenu"><div class="grid gap-1 font-bold"><a class="menu-link rounded-xl px-4 py-3 hover:bg-blue-50" href="#home">Home</a><a class="menu-link rounded-xl px-4 py-3 hover:bg-blue-50" href="#about">About Mihan</a><a class="menu-link rounded-xl px-4 py-3 hover:bg-blue-50" href="#awards">Achievements</a><a class="menu-link rounded-xl px-4 py-3 hover:bg-blue-50" href="#campaign">Campaigns</a><a class="menu-link rounded-xl px-4 py-3 hover:bg-blue-50" href="#products">Products</a><a class="menu-link rounded-xl px-4 py-3 hover:bg-blue-50" href="#brands">Brands</a><a class="menu-link rounded-xl px-4 py-3 hover:bg-blue-50" href="#distribution">Nationwide Distribution</a><a class="menu-link rounded-xl px-4 py-3 hover:bg-blue-50" href="#recipes">Recipes</a></div></div>
+</header>
+<main>
+
+<section class="relative min-h-[760px] h-[100svh] max-h-[980px] overflow-hidden bg-slate-800" id="home">
+<div class="absolute inset-0" id="heroSlides">
+<article class="hero-slide absolute inset-0 opacity-100 transition-opacity duration-700" data-slide="0" style="--hero-image:url('assets/images/1788156066734-46nzv21lfs.webp')">
+<picture class="hero-picture">
+<source media="(max-width: 767px)" srcset="assets/images/1794810140417-jj5ff1opdu.webp"/>
+<img alt="Mihan dairy products and family" class="w-full h-full object-cover block" fetchpriority="high" src="assets/images/1788156066734-46nzv21lfs.webp"/>
+</picture>
+<div class="hero-shade absolute inset-0"></div>
+<div class="absolute inset-x-0 bottom-20 z-10 container-wide text-white md:bottom-24">
+<p class="mb-3 text-lg font-semibold text-blue-100 md:text-2xl">Freshness, Straight from Nature</p>
+<h1 class="max-w-2xl text-4xl font-black leading-tight md:text-6xl">Buffalo Cheese</h1>
+<p class="mt-4 text-lg text-white/85 md:text-2xl">Mihan Buffalo Cheese: A Different Taste and Quality Experience</p>
+<a class="mt-8 inline-flex rounded-full bg-blue-600 px-9 py-4 text-lg font-bold shadow-lg transition hover:bg-blue-700" href="#icecream-city">Learn More</a>
+</div>
+</article>
+<article class="hero-slide absolute inset-0 opacity-0 transition-opacity duration-700" data-slide="1" style="--hero-image:url('assets/images/1792396722038-vxlud9fhrpg.webp')">
+<picture class="hero-picture">
+<source media="(max-width: 767px)" srcset="assets/images/1794810167955-ey6qirc5l4u.webp"/>
+<img alt="Mihan ice cream products" class="w-full h-full object-cover block" fetchpriority="auto" src="assets/images/1792396722038-vxlud9fhrpg.webp"/>
+</picture>
+<div class="hero-shade absolute inset-0"></div>
+<div class="absolute inset-x-0 bottom-20 z-10 container-wide text-white md:bottom-24">
+<p class="mb-3 text-lg font-semibold text-blue-100 md:text-2xl">A Delicious Choice Every Day</p>
+<h2 class="max-w-2xl text-4xl font-black leading-tight md:text-6xl">The Good Taste of Life</h2>
+<p class="mt-4 text-lg text-white/85 md:text-2xl">A Variety of Products for Memorable Moments</p>
+<a class="mt-8 inline-flex rounded-full bg-blue-600 px-9 py-4 text-lg font-bold shadow-lg transition hover:bg-blue-700" href="#icecream-city">Explore Products</a>
+</div>
+</article>
+<article class="hero-slide absolute inset-0 opacity-0 transition-opacity duration-700" data-slide="2" style="--hero-image:url('assets/images/1795419142642-zd73lx2tnk.webp')">
+<picture class="hero-picture">
+<source media="(max-width: 767px)" srcset="assets/images/1795419156156-si8byfofdme.webp"/>
+<img alt="A variety of Mihan products" class="w-full h-full object-cover block" fetchpriority="auto" src="assets/images/1795419142642-zd73lx2tnk.webp"/>
+</picture>
+<div class="hero-shade absolute inset-0"></div>
+<div class="absolute inset-x-0 bottom-20 z-10 container-wide text-white md:bottom-24">
+<p class="mb-3 text-lg font-semibold text-blue-100 md:text-2xl">Every Day with Mihan</p>
+<h2 class="max-w-2xl text-4xl font-black leading-tight md:text-6xl"> A City of a Thousand Cheeses </h2>
+<p class="mt-4 text-lg text-white/85 md:text-2xl">A Variety of Products for Memorable Moments</p>
+<a class="mt-8 inline-flex rounded-full bg-blue-600 px-9 py-4 text-lg font-bold shadow-lg transition hover:bg-blue-700" href="#icecream-city">Explore Products</a>
+</div>
+</article>
+</div>
+<div class="absolute bottom-7 left-1/2 z-20 flex -translate-x-1/2 items-center gap-3">
+<button aria-label="Previous slide" class="grid h-10 w-10 place-items-center rounded-full border border-white/60 text-white hover:bg-white/20" id="prevSlide">‹</button>
+<div class="flex gap-2" id="slideDots"><button aria-label="Slide 1" class="h-2.5 w-8 rounded-full bg-white"></button><button aria-label="Slide 2" class="h-2.5 w-2.5 rounded-full bg-white/50"></button><button aria-label="Slide 3" class="h-2.5 w-2.5 rounded-full bg-white/50"></button></div>
+<button aria-label="Next slide" class="grid h-10 w-10 place-items-center rounded-full border border-white/60 text-white hover:bg-white/20" id="nextSlide">›</button>
+</div>
+<span class="absolute bottom-8 right-6 z-20 hidden text-sm text-white/80 md:block">Scroll to explore more</span>
+</section>
+
+<section class="container-wide grid items-center gap-10 py-20 md:py-28 lg:grid-cols-2 lg:gap-20" id="about"><div class="reveal flex justify-center"><img alt="Illustration of Mihan’s Founder" class="w-64 rounded-[2rem] shadow-xl md:w-[390px]" src="./assets/images/story-founder.18e957a1.png"/></div><div class="reveal text-right"><span class="section-kicker">The Story of a Great Beginning</span><h2 class="mt-5 text-4xl font-black text-slate-900 md:text-5xl">The Father of a Dream!</h2><h3 class="mt-4 text-xl font-extrabold md:text-2xl">The Man Who Created the Taste of Happiness</h3><p class="mt-7 text-lg leading-9 text-slate-500 md:text-xl md:leading-10">Mihan founder Ayoub Paydari began with a simple sales venture. Through determination and ambition, he built a familiar name in the food industry. <br/>Discover the inspiring story of a man who built Mihan through hard work, passion and honesty. </p><a class="mt-8 inline-flex rounded-full bg-blue-600 px-8 py-4 text-lg font-bold text-white hover:bg-blue-700" href="./pages/about-en.html">Explore Mihan’s History</a></div></section>
+
+<section class="bg-[#f5f7fc] py-20 md:py-28" id="cercle"> <div class="container-wide grid items-center gap-10 lg:grid-cols-2"><div class="reveal"><h2 class="text-3xl font-black leading-relaxed text-[#174c9d] md:text-4xl">Mihan’s international awards and standards reflect its commitment to quality: a national pride with global standards.</h2><p class="mt-6 text-lg leading-9 text-[#42628f] md:text-xl">With half a century of dedication and innovation, Mihan has earned national awards and respected distinctions in the food industry. These achievements reflect the trust of millions of families and our commitment to quality and consumer needs.</p></div><div class="reveal flex justify-center"><div class="award-wheel"><div class="award-center"><img alt="Mihan Logo" src="assets/images/mihan-logo.3h4xrpyvka6ut.webp"/></div><img class="award a1" src="assets/images/award-1.webp"/><img class="award a2" src="assets/images/award-2.webp"/><img class="award a3" src="assets/images/award-4.webp"/><img class="award a4" src="assets/images/award-1.webp"/><img class="award a5" src="assets/images/award-2.webp"/><img class="award a6" src="assets/images/award-4.webp"/><img class="award a7" src="assets/images/award-4.webp"/><img class="award a8" src="assets/images/award-1.webp"/><img class="award a9" src="assets/images/award-4.webp"/><img class="award a10" src="assets/images/award-1.webp"/><img class="award a11" src="assets/images/award-2.webp"/><img class="award a12" src="assets/images/award-4.webp"/></div></div></div></section>
+
+<section class="campaign-section hidden py-20 md:py-24" id="campaign-legacy"><div class="container-wide"><div class="reveal mx-auto max-w-2xl rounded-[2rem] border border-white/30 bg-[#092c61]/75 p-7 text-center text-white shadow-2xl backdrop-blur md:p-10"><p class="text-blue-100">Mihan Campaigns</p><h2 class="mt-3 text-3xl font-black md:text-4xl" id="campaignTitle">Mirex World</h2><p class="mt-4 text-lg md:text-xl" id="campaignDesc">Scan, Play and Win</p><button class="mt-7 rounded-full border border-blue-400 px-8 py-3 font-bold transition hover:bg-blue-600" id="campaignInfo">View Campaign Details →</button></div><div class="campaign-stage reveal"><div class="campaign-side side-left"><span>Mihan Campaigns</span><b>Exciting Prizes</b></div><div class="campaign-poster"><div class="poster-top">MIHــAN PRESENTS</div><div class="poster-mascot">🦁</div><h3>Mirex World</h3><p>Scan, play and win!</p><div class="poster-prizes"><span>🎮</span><span>🛴</span><span>🚲</span><span>🎁</span></div></div><div class="campaign-side side-right"><span>Join Mihan</span><b>Moments of Excitement</b></div></div><div class="mt-8 flex items-center justify-center gap-5"><button aria-label="Previous campaign" class="round-control" id="campaignPrev">‹</button><div class="flex gap-3" id="campaignDots"><button class="dot active"></button><button class="dot"></button><button class="dot"></button></div><button aria-label="Next campaign" class="round-control" id="campaignNext">›</button></div><div class="mt-8 text-center"><a class="inline-flex rounded-full border border-blue-300 bg-blue-600 px-10 py-4 text-lg font-extrabold text-white shadow-lg hover:bg-blue-700" href="#recipes">View All Campaigns →</a></div></div></section>
+<section aria-label="Mihan Featured Campaigns" class="mih-hero" id="campaign">
+<div aria-roledescription="carousel" class="swiper mihSwiper" dir="ltr">
+<div class="swiper-wrapper">
+<article class="swiper-slide mih-slide" data-label="Mihan Campaigns" data-link="View Campaign Details" data-title="Win 100 Million Tomans Every Day + a Dream Apartment Prize" style="--mih-slide-image:url('assets/images/c3.webp')">
+<div class="mih-poster"><img alt="Mihan campaign poster" src="assets/images/c3.webp"/></div>
+</article>
+<article class="swiper-slide mih-slide" data-label="Mihan Products" data-link="Explore Products" data-title="A World of Delicious Mihan Flavours" style="--mih-slide-image:url('assets/images/c2.webp')">
+<div class="mih-poster"><img alt="Mihan product poster" src="assets/images/c2.webp"/></div>
+</article>
+<article class="swiper-slide mih-slide" data-label="Featured Campaign" data-link="Learn More" data-title="With Mihan, Every Day Is a Sweet Occasion" style="--mih-slide-image:url('assets/images/c1.webp')">
+<div class="mih-poster"><img alt="Featured Mihan campaign poster" src="assets/images/c1.webp"/></div>
+</article>
+</div>
+</div>
+<div class="mih-hero-content" dir="ltr">
+<span class="mih-hero-label" id="mihLabel">Mihan Campaigns</span>
+<h1 id="mihTitle">Win 100 Million Tomans Every Day + a Dream Apartment Prize</h1>
+<a class="mih-hero-link rounded-full" href="#icecream-city" id="mihLink"><span id="mihLinkText">View Campaign Details</span><span aria-hidden="true">←</span></a>
+</div>
+<div aria-label="Campaign slider controls" class="mih-slider-controls">
+<button aria-label="Previous slide" class="mih-arrow mih-prev round" type="button">‹</button>
+<div aria-label="Choose a slide" class="mih-pagination"></div>
+<button aria-label="Next slide" class="mih-arrow mih-next" type="button">›</button>
+</div>
+<a class="mih-all-link" href="#icecream-city">View All Campaigns<span aria-hidden="true">←</span></a>
+</section>
+<section aria-label="Mirex World" class="mirex-section" id="mirex-world">
+<video aria-label="Mirex World video" autoplay="" class="mirex-video" id="mirexVideo" loop="" muted="" playsinline="" poster="assets/images/c1.webp" preload="auto" webkit-playsinline="">
+<source src="assets/video/mirex-bg-portrait%20(1).mp4" type="video/mp4"/>
+</video>
+<div aria-hidden="true" class="mirex-video-shade"></div>
+<div class="mirex-heading" dir="ltr">
+<span>Mirex World</span>
+<h2>A Sweet Adventure with Mihan</h2>
+<p>Enter the colourful world of Mirex, where games, excitement and delicious moments await.</p>
+</div>
+</section>
+<section aria-label="Online School Visit Booking" class="school-visit-section">
+<div class="container-wide school-visit-container">
+<picture>
+<source media="(max-width: 767px)" srcset="assets/images/school-visit-tablet.png"/>
+<img alt="Mihan online school visit booking" class="school-visit-image" loading="lazy" src="assets/images/school-visit.webp"/>
+</picture>
+</div>
+</section>
+<section class="icecream-section py-10 md:py-16 lg:py-20" id="icecream-city">
+<div class="container-wide mx-auto px-4">
+<div class="grid grid-cols-1 items-center gap-8 lg:grid-cols-[160px_minmax(300px,1fr)_minmax(350px,1fr)] lg:gap-8">
+ Categories 
+<div class="order-1 flex justify-center gap-5 sm:gap-10 lg:order-1 lg:flex-col lg:items-center lg:gap-8">
+<div class="opacity-100 transition-opacity duration-300 hover:opacity-100">
+<button aria-label="Ice Cream City" class="ice-category" data-ice="بستنی">
+<img alt="" src="assets/images/icon-icecream.2ocl7u3hw-ng6.webp"/>
+<b>Ice Cream City</b>
+</button>
+</div>
+<div class="opacity-40 transition-opacity duration-300 hover:opacity-100">
+<button aria-label="Dairy City" class="ice-category" data-ice="لبنیات">
+<img alt="" src="assets/images/icon-dairy.2zoitglbcordc.webp"/>
+<b>Dairy City</b>
+</button>
+</div>
+<div class="opacity-40 transition-opacity duration-300 hover:opacity-100">
+<button aria-label="Drinks City" class="ice-category" data-ice="نوشیدنی">
+<img alt="" src="assets/images/icon-drinks.2iu4wxludkyon.webp"/>
+<b>Drinks City</b>
+</button>
+</div>
+</div>
+ Product Display 
+<div class="order-3 flex justify-center lg:order-2">
+<div aria-live="polite" class="ice-cream-container" data-active-category="بستنی" id="iceProductShowcase">
+<img alt="Cornita ice cream" class="ice ice1" src="assets/images/ice-cornita.2ii22vajpy8gr.webp"/>
+<img alt="Lemon Salar ice cream" class="ice ice2" src="assets/images/ice-salar-lemon.0xy5ccmnikuq8.webp"/>
+<img alt="Strawberry Salar ice cream" class="ice ice3" src="assets/images/ice-salar-strawberry.1z29cdz6ygm5p.webp"/>
+<img alt="Prima Gold ice cream" class="ice ice4" src="assets/images/ice-prima-gold.1r7z94ihr5kba.webp"/>
+</div>
+</div>
+
+<div class="order-2 text-center lg:order-3 lg:text-right">
+<p class="mt-2 text-blue-600 font-bold"> The Delicious World of Mihan </p>
+<h2 class="mt-3 text-5xl font-black leading-tight text-blue-600 md:text-6xl lg:text-7xl" id="iceTitle"> Ice Cream City </h2>
+<p class="mx-auto mt-5 max-w-2xl text-lg leading-9 text-slate-500 md:text-xl lg:mx-0" id="iceDesc"> Mihan makes a wide range of products available to Iranian families through its extensive network of branches and representatives. </p>
+<a class="mt-8 inline-flex rounded-full bg-blue-600 px-10 py-4 text-lg font-extrabold text-white shadow-lg transition hover:bg-blue-700" href="#icecream-city"> Learn More </a>
+</div>
+</div>
+</div>
+</section>
+<section aria-labelledby="recipeTitle" class="recipe-section py-16 md:py-24" id="recipes">
+<div class="container-wide recipe-stage" id="recipeStage">
+<div class="recipe-display" id="recipeDisplay">
+<div class="recipe-copy text-center text-white">
+<span class="recipe-eyebrow">Homemade Delights</span>
+<h2 class="mt-5 text-3xl font-black md:text-5xl" id="recipeTitle">Authentic Iranian Flavours with Mihan</h2>
+<p class="mt-6 text-base leading-9 text-white/90 md:text-xl" id="recipeDesc">Inspired by traditional Iranian cuisine and made with Mihan products, bring the warmth of Persian family dining to your table.</p>
+<a class="recipe-all-link mt-7 inline-flex rounded-full bg-white px-8 py-3.5 text-base font-extrabold text-slate-900 shadow-lg transition hover:-translate-y-1 hover:bg-blue-50" href="#recipes">View All Recipes</a>
+<button class="mt-3 block w-full rounded-full border border-white/50 px-7 py-3 text-base font-bold text-white transition hover:bg-white/10" id="recipeVideo">▷ Watch Video</button>
+</div>
+<div aria-live="polite" class="recipe-visual">
+<div class="recipe-image-frame">
+<img alt="Authentic Iranian cuisine" id="recipeImage" loading="lazy" src="assets/images/recipe-iranian-thumb.webp"/>
+</div>
+<span class="recipe-visual-label" id="recipeVisualLabel">Iranian Cuisine</span>
+</div>
+</div>
+<div aria-label="Choose a recipe category" class="recipe-tabs" id="recipeTabs" role="group">
+<span aria-hidden="true" class="recipe-tab-indicator"></span>
+<button aria-label="Iranian Cuisine" aria-pressed="true" class="recipe-tab active" data-recipe="iranian" type="button">
+<span class="recipe-tab-image"><img alt="" src="assets/images/recipe-iranian-thumb.webp"/></span><small>Iranian Cuisine</small>
+</button>
+<button aria-label="International recipes" aria-pressed="false" class="recipe-tab" data-recipe="international" type="button">
+<span class="recipe-tab-image"><img alt="" src="assets/images/recipe-international-thumb.webp"/></span><small>International</small>
+</button>
+<button aria-label="Desserts" aria-pressed="false" class="recipe-tab" data-recipe="dessert" type="button">
+<span class="recipe-tab-image"><img alt="" src="assets/images/recipe-dessert-thumb.webp"/></span><small>Desserts</small>
+</button>
+<button aria-label="Cakes" aria-pressed="false" class="recipe-tab" data-recipe="cakes" type="button">
+<span class="recipe-tab-image"><img alt="" src="assets/images/recipe-cake.webp"/></span><small>Cakes</small>
+</button>
+</div>
+</div>
+</section>
+
+<section class="brands-section brand-story py-20 text-white md:py-28" id="brands"><div class="container-wide text-center"><span class="text-blue-100">The Mihan Family</span><h2 class="mt-3 text-3xl font-black md:text-4xl">Mihan Family of Brands</h2><p class="mx-auto mt-4 max-w-xl text-blue-100">As you scroll, the Mihan logo shrinks and the family brands appear around it.</p><div class="brand-orbit brand-orbit-scroll" id="brandOrbit"><div class="brand-core" id="brandCore"><img alt="Mihan" src="./assets/images/mihan-logo.3h4xrpyvka6ut.webp"/></div><button class="brand-node n1" data-brand="Fruttare">Fruttare</button><button class="brand-node n2" data-brand="Amile">Amile</button><button class="brand-node n3" data-brand="PRIMA">PRIMA</button><button class="brand-node n4" data-brand="یوگوست">Yougost</button><button class="brand-node n5" data-brand="Torsh &amp; Scary">Torsh<br/>Scary</button><button class="brand-node n6" data-brand="FIT">FIT</button><button class="brand-node n7" data-brand="رویا">Roya</button><button class="brand-node n8" data-brand="سمفونی">Symphony</button><button class="brand-node n9" data-brand="تپشک">Tapeshak</button><button class="brand-node n10" data-brand="Fruttare">Fruttare</button><button class="brand-node n11" data-brand="Amile">Amile</button><button class="brand-node n12" data-brand="PRIMA">PRIMA</button></div><p class="mt-4 min-h-8 text-blue-100" id="brandMessage">Select a brand to learn more.</p><a class="mt-5 inline-flex rounded-full border border-white/40 px-8 py-3 font-bold hover:bg-white/10" href="#icecream-city">Explore Brand Products</a><p class="mt-14 text-sm font-bold text-blue-100">Scroll Down ﹀</p></div></section>
+
+<section class="distribution-section py-20 text-white md:py-28" id="distribution"><div class="container-wide"><div class="mb-10 text-center"><p class="font-bold text-blue-300">With You Everywhere in Iran</p><h2 class="mt-3 text-3xl font-black md:text-5xl">Mihan Nationwide Distribution</h2><p class="mt-4 text-slate-300">Choose a city to see its approximate location on the globe.</p></div><div class="grid items-center gap-8 lg:grid-cols-2"><div class="globe-panel reveal"><div aria-label="Interactive globe" class="globe-canvas" id="globeCanvas"></div><div class="globe-hint">Drag the globe to rotate it</div></div><div class="reveal"><label class="mb-3 block font-bold text-slate-200" for="citySelect">Select a City</label><select class="city-select" id="citySelect"><option value="tehran">Tehran</option><option value="sari">Sari</option><option value="ardabil">Ardabil</option><option value="mashhad">Mashhad</option><option value="tabriz">Tabriz</option><option value="mamuniyeh">Mamuniyeh</option><option value="bandarabbas">Bandar Abbas</option><option value="ahvaz">Ahvaz</option><option value="shiraz">Shiraz</option></select><div class="selected-city-card" id="selectedCityCard"><span class="text-sm text-blue-300">Selected Location</span><h3 class="mt-2 text-3xl font-black" id="selectedCityName">Tehran</h3><p class="mt-3 leading-8 text-slate-300" id="selectedCityDesc">Sample distribution network centre in north-central Iran.</p><div class="mt-5 flex items-center gap-2 text-sm text-emerald-300"><span class="h-2 w-2 rounded-full bg-emerald-400"></span>The city marker is active on the globe</div></div><div class="city-list mt-5" id="cityList"><div class="city-item"><button class="city-toggle" data-city="tehran"><span>Tehran</span><span>⌄</span></button><p>Sample distribution network centre in north-central Iran.</p></div><div class="city-item"><button class="city-toggle" data-city="sari"><span>Sari</span><span>⌄</span></button><p>Sample distribution coverage in Mazandaran Province.</p></div><div class="city-item"><button class="city-toggle" data-city="ardabil"><span>Ardabil</span><span>⌄</span></button><p>Sample location in northwestern Iran.</p></div><div class="city-item"><button class="city-toggle" data-city="mashhad"><span>Mashhad</span><span>⌄</span></button><p>Sample location in northeastern Iran.</p></div><div class="city-item"><button class="city-toggle" data-city="tabriz"><span>Tabriz</span><span>⌄</span></button><p>Sample location in northwestern Iran.</p></div><div class="city-item"><button class="city-toggle" data-city="mamuniyeh"><span>Mamuniyeh</span><span>⌄</span></button><p>Sample location in Markazi Province.</p></div></div></div></div></div></section>
+
+</main>
+<footer aria-label="Mihan Website Footer" class="mihan-footer">
+<a aria-label="Back to Top" class="mihan-footer-logo" href="#home">
+</a>
+<p class="mihan-footer-intro">With more than half a century of experience, Mihan continues its journey of quality, innovation and partnership with families.</p>
+<div class="mihan-newsletter">
+<h2>Join the Mihan Newsletter</h2>
+<form class="newsletter-form" id="newsletterForm">
+<label class="sr-only" for="newsletterEmail">Your Email</label>
+<input id="newsletterEmail" placeholder="Enter your email address" required="" type="email"/>
+<button aria-label="Subscribe to the newsletter" type="submit">←</button>
+</form>
+<p aria-live="polite" class="newsletter-message" id="newsletterMessage" role="status">Subscribe to receive the latest news from Mihan.</p>
+</div>
+<div class="mihan-footer-divider container-wide"></div>
+<div class="mihan-footer-columns container-wide">
+<div class="footer-contact-col">
+<h3>Contact Us</h3>
+<a class="footer-contact-item" href="mailto:info@mihan-dairy.com"><span aria-hidden="true">✉</span> INFO@MIHAN-DAIRY.COM</a>
+<a class="footer-contact-item" href="#contact"><span aria-hidden="true">⌕</span> Customer Care and Contact Form</a>
+<a class="footer-contact-item" href="#distribution"><span aria-hidden="true">⌖</span> Distribution Network and Branch Locations</a>
+</div>
+<div>
+<h3>Products</h3>
+<a href="#icecream-city">Mihan Dairy Products</a>
+<a href="#icecream-city">Mihan Ice Creams</a>
+<a href="#icecream-city">Mihan Drinks</a>
+</div>
+<div>
+<h3>Mihan</h3>
+<a href="#about">About Mihan</a>
+<a href="#cercle">Awards and Standards</a>
+<a href="#brands">Mihan Family Brands</a>
+<a href="#campaign">Mihan Campaigns</a>
+<a href="#recipes">Cooking with Mihan</a>
+</div>
+<div>
+<h3>More Sections</h3>
+<a href="#brands">Family Brands</a>
+<a href="#distribution">Nationwide Distribution</a>
+<a href="#contact">Contact the Company</a>
+<a href="#contact">Terms and Privacy</a>
+</div>
+</div>
+<div class="mihan-footer-bottom container-wide">
+
+<span>Designed and Developed by: <strong>Mahshad Hosseini Tabar<br/>MAHSHAD HOSSEINI TABAR</strong></span>
+</div>
+</footer>
+<button aria-label="Back to top" class="fixed bottom-5 left-5 z-40 hidden h-12 w-12 rounded-full bg-blue-600 text-2xl text-white shadow-lg" id="backToTop">↑</button>
+<div aria-labelledby="modalTitle" aria-modal="true" class="fixed inset-0 z-[70] hidden items-center justify-center bg-slate-950/60 p-4" id="modal" role="dialog"><div class="w-full max-w-md rounded-3xl bg-white p-6 text-slate-800 shadow-2xl"><div class="flex items-center justify-between"><h3 class="text-xl font-black" id="modalTitle">Details</h3><button aria-label="Close" class="rounded-full bg-slate-100 px-3 py-1 text-xl" id="modalClose">×</button></div><p class="mt-5 leading-8 text-slate-600" id="modalText"></p><button class="mt-6 w-full rounded-full bg-blue-600 py-3 font-bold text-white" id="modalOk"></button></div></div>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11.2.10/swiper-bundle.min.js"></script>
+<script defer="" src="./assets/js/script.js"></script>
+<script defer="" src="./assets/js/finishing-touches.js"></script>
+<script defer="" src="./assets/js/globe.js"></script>
+</body></html>

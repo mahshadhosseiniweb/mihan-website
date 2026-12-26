@@ -1,0 +1,588 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="   میهن  Tailwind CSS و JavaScript">
+  <title>میهن | طعم خاطره‌انگیز زندگی</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11.2.10/swiper-bundle.min.css" />
+  <link rel="icon" type="image/webp" href="assets/images/mihan-logo.3h4xrpyvka6ut.webp">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
+  <link href="./assets/css/output.css" rel="stylesheet">
+  <link href="./assets/css/overrides.css" rel="stylesheet">
+  <link href="./assets/css/finishing-touches.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+
+<body class="bg-white text-slate-800">
+  <header class="fixed inset-x-2  z-50 md:inset-x-4  md: top-4 md:px-6">
+    <nav
+      class="container-wide blue-gradient menu-shadow flex h-[48px] items-center justify-between rounded-full px-3 text-white sm:px-5 md:h-[65px] md:px-9">
+
+      <div class=" flex  shrink-0  ">
+        <button id="menuToggle" class=" flex items-center gap-2 rounded-full p-1 hover:bg-white/15 "
+          aria-label="منو"><svg viewBox="0 0 24 24" class="h-7 w-7" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round">
+            <path d="M3 6h18M3 12h18M3 18h18" />
+          </svg><span class=" hidden font-extrabold lg:inline"> دسته بندی محصولات</span></button>
+      </div>
+
+
+
+      <div class="  hidden lg:flex items-center gap-5 text-sm    font-extrabold "><a
+          class="rounded-full p-1 hover:bg-white/15 " class="rounded-full p-1 hover:bg-white/15 " href="#home">صفحه
+          اصلی</a><a class="rounded-full p-1 hover:bg-white/15 " href="#about">محصولات </a><a
+          class="rounded-full p-1 hover:bg-white/15 " href="#awards">میهن مگ</a><a
+          class="rounded-full p-1 hover:bg-white/15 " href="#products"></a>
+
+      </div>
+
+      <a href="#home" class="flex items-center gap-2" aria-label="صفحه اصلی">
+        <img src="assets/images/mihan-logo.3h4xrpyvka6ut.webp" alt="لوگوی میهن"
+          class="grid h-11 w-[82px] place-items-center md:h-12 md:w-[94px]">
+      </a>
+
+
+
+
+      <a class=" hidden lg:flex items-center gap-5 text-sm rounded-full p-1 hover:bg-white/15 " href="#brands">اشپزی با
+        میهن</a><a class=" hidden lg:flex items-center gap-5 text-sm rounded-full p-1 hover:bg-white/15"
+        href="#recipes">درباره ما</a> <a
+        class=" hidden lg:flex items-center gap-5 text-sm rounded-full p-1 hover:bg-white/15 " href="#recipes">تماس با
+        ما</a>
+
+
+
+      <div class=" flex items-center gap-1 md:gap:2">
+
+        <button id="searchToggle" class=" flex rounded-full p-2 hover:bg-white/15 md: justify-start" aria-label="جستجو"
+          title="جستجو"><svg viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="10.8" cy="10.8" r="7.2" />
+            <path d="m16.2 16.2 5 5" />
+          </svg></button>
+
+        <button id="location" class=" hidden rounded-full p-2 hover:bg-white/15 lg:flex " aria-label="لوکیشن"
+          title="لوکیشن"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+            stroke="currentColor" class="size-6">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" />
+            <path stroke-linecap="round" stroke-linejoin="round"
+              d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1 1 15 0Z" />
+          </svg> </button>
+
+        <button id="email" class=" hidden rounded-full p-2 hover:bg-white/15 lg:flex" aria-label="ایمیل"
+          title="ایمیل"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+            stroke="currentColor" class="size-6">
+            <path stroke-linecap="round" stroke-linejoin="round"
+              d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75" />
+          </svg></button>
+
+
+        <button id="phon" class=" hidden rounded-full p-2 hover:bg-white/15 lg:flex" aria-label="تلفن" title="تلفن"><svg
+            xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"
+            class="size-6">
+            <path stroke-linecap="round" stroke-linejoin="round"
+              d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 0 0 2.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 0 1-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 0 0-1.091-.852H4.5A2.25 2.25 0 0 0 2.25 4.5v2.25Z" />
+          </svg></button>
+
+        <a href="./en.html" class="language-switch" aria-label="Switch to English"><span
+            class="language-switch-code">EN</span><span>English</span></a>
+
+
+    </nav>
+    <div id="searchPanel" class="container-wide mt-3 hidden rounded-2xl bg-white p-3 shadow-xl">
+      <div class="flex gap-2"><input id="siteSearch" type="search" placeholder="نام محصول را جستجو کن..."
+          class="min-w-0 flex-1 rounded-xl border border-slate-200 px-4 py-3 outline-none focus:border-blue-500"><button
+          id="searchSubmit" class="rounded-xl bg-blue-600 px-5 font-bold text-white">جستجو</button></div>
+    </div>
+    <div id="mobileMenu" class="container-wide mt-3 hidden rounded-3xl bg-white p-4 text-slate-800 shadow-xl">
+      <div class="grid gap-1 font-bold"><a class="menu-link rounded-xl px-4 py-3 hover:bg-blue-50" href="#home">صفحه
+          اصلی</a><a class="menu-link rounded-xl px-4 py-3 hover:bg-blue-50" href="#about">درباره میهن</a><a
+          class="menu-link rounded-xl px-4 py-3 hover:bg-blue-50" href="#awards">افتخارات</a><a
+          class="menu-link rounded-xl px-4 py-3 hover:bg-blue-50" href="#campaign">قرعه‌کشی‌ها</a><a
+          class="menu-link rounded-xl px-4 py-3 hover:bg-blue-50" href="#products">محصولات</a><a
+          class="menu-link rounded-xl px-4 py-3 hover:bg-blue-50" href="#brands">برندها</a><a
+          class="menu-link rounded-xl px-4 py-3 hover:bg-blue-50" href="#distribution">پخش سراسری</a><a
+          class="menu-link rounded-xl px-4 py-3 hover:bg-blue-50" href="#recipes">دستورهای غذایی</a></div>
+    </div>
+  </header>
+  <main>
+    <!-- section -->
+
+    <section id="home" class=" relative min-h-[760px] h-[100svh] max-h-[980px] overflow-hidden bg-slate-800">
+      <div id="heroSlides" class="absolute inset-0">
+        <article class="hero-slide absolute inset-0 opacity-100 transition-opacity duration-700" data-slide="0"
+          style="--hero-image:url('assets/images/1788156066734-46nzv21lfs.webp')">
+          <picture class="hero-picture">
+            <source media="(max-width: 767px)" srcset="assets/images/1794810140417-jj5ff1opdu.webp">
+            <img src="assets/images/1788156066734-46nzv21lfs.webp" alt="تصویر خانواده و محصولات لبنی میهن"
+              class="w-full h-full object-cover block" fetchpriority="high">
+          </picture>
+          <div class="hero-shade absolute inset-0"></div>
+          <div class="absolute inset-x-0 bottom-20 z-10 container-wide text-white md:bottom-24">
+            <p class="mb-3 text-lg font-semibold text-blue-100 md:text-2xl">طعم تازگی، از دل طبیعت</p>
+            <h1 class="max-w-2xl text-4xl font-black leading-tight md:text-6xl">پنیر بوفالو</h1>
+            <p class="mt-4 text-lg text-white/85 md:text-2xl">پنیر بوفالو میهن؛ تجربه‌ای متفاوت از طعم و کیفیت</p>
+            <a href="#icecream-city"
+              class="mt-8 inline-flex rounded-full bg-blue-600 px-9 py-4 text-lg font-bold shadow-lg transition hover:bg-blue-700">اطلاعات
+              بیشتر</a>
+          </div>
+        </article>
+        <article class="hero-slide absolute inset-0 opacity-0 transition-opacity duration-700" data-slide="1"
+          style="--hero-image:url('assets/images/1792396722038-vxlud9fhrpg.webp')">
+          <picture class="hero-picture">
+            <source media="(max-width: 767px)" srcset="assets/images/1794810167955-ey6qirc5l4u.webp">
+            <img src="assets/images/1788155969037-r5g4zsny5n8.webp" alt="محصولات بستنی میهن"
+              class="w-full h-full object-cover block" fetchpriority="auto">
+          </picture>
+          <div class="hero-shade absolute inset-0"></div>
+          <div class="absolute inset-x-0 bottom-20 z-10 container-wide text-white md:bottom-24">
+            <p class="mb-3 text-lg font-semibold text-blue-100 md:text-2xl">هر روز، یک انتخاب خوشمزه</p>
+            <h2 class="max-w-2xl text-4xl font-black leading-tight md:text-6xl">طعم خوب زندگی</h2>
+            <p class="mt-4 text-lg text-white/85 md:text-2xl">محصولات متنوع برای لحظه‌های دوست‌داشتنی</p>
+            <a href="#icecream-city"
+              class="mt-8 inline-flex rounded-full bg-blue-600 px-9 py-4 text-lg font-bold shadow-lg transition hover:bg-blue-700">دیدن
+              محصولات</a>
+          </div>
+        </article>
+        <article class="hero-slide absolute inset-0 opacity-0 transition-opacity duration-700" data-slide="2"
+          style="--hero-image:url('assets/images/1795419142642-zd73lx2tnk.webp')">
+          <picture class="hero-picture">
+            <source media="(max-width: 767px)" srcset="assets/images/1795419156156-si8byfofdme.webp">
+            <img src="assets/images/1795419142642-zd73lx2tnk.webp" alt="محصولات متنوع میهن"
+              class="w-full h-full object-cover block" fetchpriority="auto">
+          </picture>
+          <div class="hero-shade absolute inset-0"></div>
+          <div class="absolute inset-x-0 bottom-20 z-10 container-wide text-white md:bottom-24">
+            <p class="mb-3 text-lg font-semibold text-blue-100 md:text-2xl">هر روز با میهن</p>
+            <h2 class="max-w-2xl text-4xl font-black leading-tight md:text-6xl"> یک شهر هزار پنیر </h2>
+            <p class="mt-4 text-lg text-white/85 md:text-2xl">محصولات متنوع برای لحظه‌های دوست‌داشتنی</p>
+            <a href="#icecream-city"
+              class="mt-8 inline-flex rounded-full bg-blue-600 px-9 py-4 text-lg font-bold shadow-lg transition hover:bg-blue-700">دیدن
+              محصولات</a>
+          </div>
+        </article>
+
+      </div>
+      <div class="absolute bottom-7 left-1/2 z-20 flex -translate-x-1/2 items-center gap-3">
+        <button id="prevSlide"
+          class="grid h-10 w-10 place-items-center rounded-full border border-white/60 text-white hover:bg-white/20"
+          aria-label="اسلاید قبلی">‹</button>
+        <div id="slideDots" class="flex gap-2"><button class="h-2.5 w-8 rounded-full bg-white"
+            aria-label="اسلاید ۱"></button><button class="h-2.5 w-2.5 rounded-full bg-white/50"
+            aria-label="اسلاید ۲"></button><button class="h-2.5 w-2.5 rounded-full bg-white/50"
+            aria-label="اسلاید ۳"></button></div>
+        <button id="nextSlide"
+          class="grid h-10 w-10 place-items-center rounded-full border border-white/60 text-white hover:bg-white/20"
+          aria-label="اسلاید بعدی">›</button>
+      </div>
+      <span class="absolute bottom-8 right-6 z-20 hidden text-sm text-white/80 md:block">برای مشاهده بخش بعد اسکرول
+        کنید</span>
+    </section>
+
+
+    <section id="about" class="container-wide grid items-center gap-10 py-20 md:py-28 lg:grid-cols-2 lg:gap-20">
+      <div class="reveal flex justify-center"><img src="./assets/images/story-founder.18e957a1.png"
+          alt="تصویر نمادین داستان بنیان‌گذار میهن" class="w-64 rounded-[2rem] shadow-xl md:w-[390px]"></div>
+      <div class="reveal text-right"><span class="section-kicker">داستان یک شروع بزرگ</span>
+        <h2 class="mt-5 text-4xl font-black text-slate-900 md:text-5xl">پدر یک رؤیا!</h2>
+        <h3 class="mt-4 text-xl font-extrabold md:text-2xl">مردی که طعم شادی را ساخت</h3>
+        <p class="mt-7 text-lg leading-9 text-slate-500 md:text-xl md:leading-10">ایوب پایداری، بنیان‌گذار میهن، مسیرش
+          را از یک چرخه ساده فروش آغاز کرد و با پشتکار و نگاهی بزرگ، نامی آشنا در صنعت غذا ساخت.
+          <br>در این بخش، روایت الهام‌بخش مردی را می‌خوانید که میهن را از دل تلاش، عشق و صداقت بنا کرد.
+        </p><a href="pages/about.html"
+          class="mt-8 inline-flex rounded-full bg-blue-600 px-8 py-4 text-lg font-bold text-white hover:bg-blue-700">مشاهده
+          تاریخچه میهن</a>
+      </div>
+    </section>
+
+
+    <section class="reveal opacity-0 translate-y-12 transition-all duration-1000 " id="cercle"
+      class="bg-[#f5f7fc] py-20 md:py-28">
+      <div class="container-wide grid items-center gap-10 lg:grid-cols-2">
+        <div class="reveal">
+          <h2 class="text-3xl font-black leading-relaxed text-[#174c9d] md:text-4xl">افتخارات و استانداردهای جهانی میهن؛
+            نماد تعهد به کیفیت با شعار میهن، افتخاری ملی با استانداردهای جهانی.</h2>
+        </div>
+        <div class="reveal flex justify-center">
+          <div class="award-wheel">
+            <div class="award-center"><img src="assets/images/mihan-logo.3h4xrpyvka6ut.webp" alt="میهن"></div><img
+              src="assets/images/award-1.webp" class="award a1"><img src="assets/images/award-2.webp"
+              class="award a2"><img src="assets/images/award-4.webp" class="award a3"><img
+              src="assets/images/award-1.webp" class="award a4"><img src="assets/images/award-2.webp"
+              class="award a5"><img src="assets/images/award-4.webp" class="award a6"><img
+              src="assets/images/award-4.webp" class="award a7"><img src="assets/images/award-1.webp"
+              class="award a8"><img src="assets/images/award-4.webp" class="award a9"><img
+              src="assets/images/award-1.webp" class="award a10"><img src="assets/images/award-2.webp"
+              class="award a11"><img src="assets/images/award-4.webp" class="award a12">
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <section id="campaign" class="mih-hero" aria-label="جشنواره‌های ویژه میهن">
+      <div class="swiper mihSwiper container-wide" dir="ltr" aria-roledescription="carousel">
+        <div class="swiper-wrapper">
+          <article class="swiper-slide mih-slide" data-label="قرعه‌کشی‌های میهن"
+            data-title="هر روز ۱۰۰ میلیون تومان + جایزه رویایی آپارتمان" data-link="نمایش اطلاعات جشنواره"
+            style="--mih-slide-image:url('assets/images/c3.webp')">
+            <div class="mih-poster"><img src="assets/images/c3.webp" alt="پوستر جشنواره قرعه‌کشی‌های میهن"></div>
+          </article>
+          <article class="swiper-slide mih-slide" data-label="محصولات میهن" data-title="دنیایی از طعم‌های خوشمزه میهن"
+            data-link="مشاهده محصولات" style="--mih-slide-image:url('assets/images/c2.webp')">
+            <div class="mih-poster"><img src="assets/images/c2.webp" alt="پوستر محصولات میهن"></div>
+          </article>
+          <article class="swiper-slide mih-slide" data-label="جشنواره ویژه" data-title="با میهن، هر روز یک اتفاق شیرین"
+            data-link="اطلاعات بیشتر" style="--mih-slide-image:url('assets/images/c1.webp')">
+            <div class="mih-poster"><img src="assets/images/c1.webp" alt="پوستر جشنواره ویژه میهن"></div>
+          </article>
+        </div>
+      </div>
+
+      <div class="mih-hero-content" dir="rtl">
+        <span class="mih-hero-label" id="mihLabel">قرعه‌کشی‌های میهن</span>
+        <h1 id="mihTitle">هر روز ۱۰۰ میلیون تومان + جایزه رویایی آپارتمان</h1>
+        <a href="#icecream-city" class="mih-hero-link rounded-full" id="mihLink"><span id="mihLinkText">نمایش اطلاعات
+            جشنواره</span><span aria-hidden="true">←</span></a>
+      </div>
+
+      <div class="mih-slider-controls" aria-label="کنترل اسلایدر جشنواره">
+        <button class="mih-arrow mih-prev round" type="button" aria-label="اسلاید قبلی">‹</button>
+        <div class="mih-pagination" aria-label="انتخاب اسلاید"></div>
+        <button class="mih-arrow mih-next" type="button" aria-label="اسلاید بعدی">›</button>
+      </div>
+      <a href="#icecream-city" class="mih-all-link">نمایش همه جشنواره‌ها <span aria-hidden="true">←</span></a>
+    </section>
+
+
+
+    <section id="mirex-world" class="mirex-section" aria-label="دنیای میراکس">
+      <video id="mirexVideo" class="mirex-video pt-6" autoplay muted loop playsinline webkit-playsinline preload="auto"
+        poster="assets/images/c1.webp">
+        <source src="assets/video/mirex-bg-portrait%20(1).mp4" type="video/mp4">
+
+      </video>
+      <div class="mirex-video-shade" aria-hidden="true"></div>
+      <div class="mirex-heading" dir="rtl">
+        <span>دنیای میراکس</span>
+        <h2>یک ماجراجویی شیرین با میهن</h2>
+        <p>وارد دنیای رنگارنگ میراکس شو؛ جایی برای بازی، هیجان و لحظه‌های خوشمزه.</p>
+      </div>
+    </section>
+
+    <section class="school-visit-section" aria-label="سامانه رزرو آنلاین بازدید مدارس">
+      <div class="container-wide school-visit-container">
+        <picture>
+          <source media="(max-width: 767px)" srcset="assets/images/school-visit-tablet.png">
+          <img src="assets/images/school-visit.webp" alt="سامانه رزرو آنلاین بازدید مدارس میهن"
+            class="school-visit-image" loading="lazy">
+        </picture>
+      </div>
+    </section>
+
+
+
+    <section id="icecream-city" class="icecream-section py-10 md:py-16 lg:py-20">
+      <div class="container-wide mx-auto px-4">
+
+        <div
+          class="grid grid-cols-1 items-center gap-8 lg:grid-cols-[160px_minmax(300px,1fr)_minmax(350px,1fr)] lg:gap-8">
+
+          <div class="order-1 flex justify-center gap-5 sm:gap-10 lg:order-1 lg:flex-col lg:items-center lg:gap-8">
+
+            <div class="opacity-100 transition-opacity duration-300 hover:opacity-100">
+              <button class="ice-category" data-ice="بستنی">
+                <img src="assets/images/icon-icecream.2ocl7u3hw-ng6.webp" alt="">
+                <b>شهر بستنی</b>
+              </button>
+            </div>
+
+            <div class="opacity-40 transition-opacity duration-300 hover:opacity-100">
+              <button class="ice-category" data-ice="لبنیات">
+                <img src="assets/images/icon-dairy.2zoitglbcordc.webp" alt="">
+                <b>شهر لبنیات</b>
+              </button>
+            </div>
+
+            <div class="opacity-40 transition-opacity duration-300 hover:opacity-100">
+              <button class="ice-category" data-ice="نوشیدنی">
+                <img src="assets/images/icon-drinks.2iu4wxludkyon.webp" alt="">
+                <b>شهر نوشیدنی</b>
+              </button>
+            </div>
+
+          </div>
+          <div class="order-3 flex justify-center lg:order-2">
+
+            <div class="ice-cream-container" id="iceProductShowcase" data-active-category="بستنی" aria-live="polite">
+              <img src="assets/images/ice-cornita.2ii22vajpy8gr.webp" class="ice ice1" alt="بستنی کورنیتا">
+              <img src="assets/images/ice-salar-lemon.0xy5ccmnikuq8.webp" class="ice ice2" alt="بستنی سالار لیمویی">
+              <img src="assets/images/ice-salar-strawberry.1z29cdz6ygm5p.webp" class="ice ice3"
+                alt="بستنی سالار توت‌فرنگی">
+              <img src="assets/images/ice-prima-gold.1r7z94ihr5kba.webp" class="ice ice4" alt="بستنی پریما گلد">
+            </div>
+
+          </div>
+
+          <div class="order-2 text-center lg:order-3 lg:text-right">
+
+            <p class="mt-2 text-blue-600 font-bold">
+              دنیای خوشمزه میهن
+            </p>
+
+            <h2 id="iceTitle" class="mt-3 text-5xl font-black leading-tight text-blue-600 md:text-6xl lg:text-7xl">
+
+              شهر بستنی
+
+            </h2>
+
+            <p id="iceDesc" class="mx-auto mt-5 max-w-2xl text-lg leading-9 text-slate-500 md:text-xl lg:mx-0">
+
+              میهن با شبکه‌ای قدرتمند از شعب و نمایندگی‌ها، محصولات متنوع را در دسترس خانواده‌های ایرانی قرار می‌دهد.
+
+            </p>
+
+            <a href="#icecream-city"
+              class="mt-8 inline-flex rounded-full bg-blue-600 px-10 py-4 text-lg font-extrabold text-white shadow-lg transition hover:bg-blue-700">
+
+              اطلاعات بیشتر
+
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+
+    <section id="recipes" class="recipe-section py-16 md:py-24" aria-labelledby="recipeTitle">
+      <div id="recipeStage" class="container-wide recipe-stage">
+        <div id="recipeDisplay" class="recipe-display">
+          <div class="recipe-copy text-center text-white">
+            <span class="recipe-eyebrow">خوشمزه‌های خانگی</span>
+            <h2 id="recipeTitle" class="mt-5 text-3xl font-black md:text-5xl">طعم اصیل غذاهای ایرانی با میهن</h2>
+            <p id="recipeDesc" class="mt-6 text-base leading-9 text-white/90 md:text-xl">با الهام از غذاهای اصیل ایرانی
+              و استفاده از محصولات میهن، طعم دلنشین سفره‌های ایرانی را تازه کنیم.</p>
+            <a href="#recipes"
+              class="recipe-all-link mt-7 inline-flex rounded-full bg-white px-8 py-3.5 text-base font-extrabold text-slate-900 shadow-lg transition hover:-translate-y-1 hover:bg-blue-50">مشاهده
+              همه دستورها</a>
+            <button id="recipeVideo"
+              class="mt-3 block w-full rounded-full border border-white/50 px-7 py-3 text-base font-bold text-white transition hover:bg-white/10">▷
+              مشاهده ویدیو</button>
+          </div>
+          <div class="recipe-visual" aria-live="polite">
+            <div class="recipe-image-frame">
+              <img id="recipeImage" src="assets/images/recipe-iranian-thumb.webp" alt="غذای اصیل ایرانی" loading="lazy">
+            </div>
+            <span id="recipeVisualLabel" class="recipe-visual-label">غذاهای ایرانی</span>
+          </div>
+        </div>
+
+        <div id="recipeTabs" class="recipe-tabs" role="group" aria-label="انتخاب دسته دستور غذا">
+          <span class="recipe-tab-indicator" aria-hidden="true"></span>
+          <button class="recipe-tab active" type="button" data-recipe="iranian" aria-pressed="true"
+            aria-label="غذاهای ایرانی">
+            <span class="recipe-tab-image"><img src="assets/images/recipe-iranian-thumb.webp"
+                alt=""></span><small>غذاهای ایرانی</small>
+          </button>
+          <button class="recipe-tab" type="button" data-recipe="international" aria-pressed="false"
+            aria-label="غذاهای بین‌المللی">
+            <span class="recipe-tab-image"><img src="assets/images/recipe-international-thumb.webp"
+                alt=""></span><small>بین‌المللی</small>
+          </button>
+          <button class="recipe-tab" type="button" data-recipe="dessert" aria-pressed="false" aria-label="دسرها">
+            <span class="recipe-tab-image"><img src="assets/images/recipe-dessert-thumb.webp"
+                alt=""></span><small>دسرها</small>
+          </button>
+          <button class="recipe-tab" type="button" data-recipe="cakes" aria-pressed="false" aria-label="کیک‌ها">
+            <span class="recipe-tab-image"><img src="assets/images/recipe-cake.webp" alt=""></span><small>کیک‌ها</small>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section id="brands" class="brands-section brand-story py-20 text-white md:py-28">
+      <div class="container-wide text-center"><span class="text-blue-100">خانواده بزرگ میهن</span>
+        <h2 class="mt-3 text-3xl font-black md:text-4xl">برندهای زیرمجموعه میهن</h2>
+        <p class="mx-auto mt-4 max-w-xl text-blue-100"></p>
+        <div class="brand-orbit brand-orbit-scroll" id="brandOrbit">
+          <div class="brand-core" id="brandCore"><img src="assets/images/mihan-logo.3h4xrpyvka6ut.webp" alt="میهن">
+          </div><button class="brand-node n1" data-brand="Fruttare"><img src="assets/images/fit.webp"
+              alt=""></button><button class="brand-node n2" data-brand="Amile"><img src="assets/images/prima.webp"
+              alt=""></button><button class="brand-node n3" data-brand="PRIMA"><img src="assets/images/roya.webp"
+              alt=""></button><button class="brand-node n4"><img src="assets/images/symphony.webp"
+              alt=""></button><button class="brand-node n5" data-brand="Torsh Scary"><img src="assets/images/yogo.webp"
+              alt=""></button><button class="brand-node n6" data-brand="FIT"><img src="assets/images/torsh.webp"
+              alt=""></button><button class="brand-node n7"><img src="assets/images/carnilo.webp"
+              alt=""></button><button class="brand-node n8" data-brand="سمفونی"><img src="assets/images/fruttare.webp"
+              alt=""></button><button class="brand-node n9"><img src="assets/images/yogo.webp" alt=""></button><button
+            class="brand-node n10" data-brand="Fruttare"><img src="assets/images/torsh.webp" alt=""></button><button
+            class="brand-node n11" data-brand="Amile"><img src="assets/images/carnilo.webp" alt=""></button><button
+            class="brand-node n12" data-brand="PRIMA"><img src="assets/images/fruttare.webp" alt=""></button>
+        </div>
+        <p id="brandMessage" class="mt-4 min-h-8 text-blue-100">برای آشنایی با هر برند، روی نشان آن بزن.</p><a
+          href="#products"
+          class="mt-5 inline-flex rounded-full border border-white/40 px-8 py-3 font-bold hover:bg-white/10">مشاهده
+          محصولات برندها</a>
+        <p class="mt-14 text-sm font-bold text-blue-100">اسکرول کنید ﹀</p>
+      </div>
+    </section>
+
+    <section id="distribution" class="distribution-section py-20 text-white md:py-28">
+      <div class="container-wide">
+        <div class="mb-10 text-center">
+          <p class="font-bold text-blue-300">در هر نقطه از ایران، همراه شماییم</p>
+          <h2 class="mt-3 text-3xl font-black md:text-5xl">شبکه پخش سراسری میهن</h2>
+          <p class="mt-4 text-slate-300">یک شهر را انتخاب کن تا موقعیت تقریبی آن روی کره نمایش داده شود.</p>
+        </div>
+        <div class="grid items-center gap-8 lg:grid-cols-2">
+          <div class="globe-panel reveal">
+            <div id="globeCanvas" class="globe-canvas" aria-label="کره زمین تعاملی"></div>
+            <div class="globe-hint">برای چرخاندن کره، آن را بکش</div>
+          </div>
+          <div class="reveal"><label for="citySelect" class="mb-3 block font-bold text-slate-200">انتخاب
+              شهر</label><select id="citySelect" class="city-select">
+              <option value="tehran">تهران</option>
+              <option value="sari">ساری</option>
+              <option value="ardabil">اردبیل</option>
+              <option value="mashhad">مشهد</option>
+              <option value="tabriz">تبریز</option>
+              <option value="mamuniyeh">مأمونیه</option>
+              <option value="bandarabbas">بندرعباس</option>
+              <option value="ahvaz">اهواز</option>
+              <option value="shiraz">شیراز</option>
+            </select>
+            <div id="selectedCityCard" class="selected-city-card"><span class="text-sm text-blue-300">موقعیت
+                انتخاب‌شده</span>
+              <h3 id="selectedCityName" class="mt-2 text-3xl font-black">تهران</h3>
+              <p id="selectedCityDesc" class="mt-3 leading-8 text-slate-300">مرکز شبکه نمونه توزیع در شمال مرکز ایران.
+              </p>
+              <div class="mt-5 flex items-center gap-2 text-sm text-emerald-300"><span
+                  class="h-2 w-2 rounded-full bg-emerald-400"></span>نشانگر شهر روی کره فعال است</div>
+            </div>
+            <div id="cityList" class="city-list mt-5">
+              <div class="city-item"><button class="city-toggle"
+                  data-city="tehran"><span>تهران</span><span>⌄</span></button>
+                <p>مرکز شبکه نمونه توزیع در شمال مرکز ایران.</p>
+              </div>
+              <div class="city-item"><button class="city-toggle"
+                  data-city="sari"><span>ساری</span><span>⌄</span></button>
+                <p>پوشش نمونه توزیع در استان مازندران.</p>
+              </div>
+              <div class="city-item"><button class="city-toggle"
+                  data-city="ardabil"><span>اردبیل</span><span>⌄</span></button>
+                <p>موقعیت نمونه در شمال غرب ایران.</p>
+              </div>
+              <div class="city-item"><button class="city-toggle"
+                  data-city="mashhad"><span>مشهد</span><span>⌄</span></button>
+                <p>موقعیت نمونه در شمال شرق ایران.</p>
+              </div>
+              <div class="city-item"><button class="city-toggle"
+                  data-city="tabriz"><span>تبریز</span><span>⌄</span></button>
+                <p>موقعیت نمونه در شمال غرب ایران.</p>
+              </div>
+              <div class="city-item"><button class="city-toggle"
+                  data-city="mamuniyeh"><span>مأمونیه</span><span>⌄</span></button>
+                <p>موقعیت نمونه در استان مرکزی.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <footer class="mihan-footer" aria-label=" سایت میهن">
+
+    <a href="#home" class="mihan-footer-logo" aria-label="بازگشت به بالای صفحه">
+
+    </a>
+    <p class="mihan-footer-intro flex justify-center pr-6">میهن با بیش از نیم‌قرن سابقه، در مسیر کیفیت، نوآوری و همراهی
+      با خانواده‌های ایرانی قدم برمی‌دارد.</p>
+    <div class="mihan-newsletter">
+      <h2>عضویت در خبرنامه میهن</h2>
+      <form id="newsletterForm" class="newsletter-form">
+        <label class="sr-only" for="newsletterEmail">ایمیل شما</label>
+        <input id="newsletterEmail" type="email" placeholder="ایمیل خود را وارد کنید" required>
+        <button type="submit" aria-label="ثبت ایمیل در خبرنامه">←</button>
+      </form>
+      <p id="newsletterMessage" class="newsletter-message" role="status" aria-live="polite">با ثبت ایمیل، از خبرهای تازه
+        میهن باخبر شو.</p>
+    </div>
+    </div>
+
+    <div class="mihan-footer-divider container-wide"></div>
+
+    <div class="mihan-footer-columns container-wide">
+      <div class="footer-contact-col">
+        <h3>ارتباط با ما</h3>
+        <a href="mailto:info@mihan-dairy.com" class="footer-contact-item"><span aria-hidden="true">✉</span>
+          INFO@MIHAN-DAIRY.COM</a>
+        <a href="#contact" class="footer-contact-item"><span aria-hidden="true">⌕</span> صدای مشتری و فرم ارتباط</a>
+        <a href="#distribution" class="footer-contact-item"><span aria-hidden="true">⌖</span> شبکه پخش و موقعیت شعب</a>
+      </div>
+
+      <div>
+        <h3>محصولات</h3>
+        <a href="#icecream-city">انواع لبنیات میهن</a>
+        <a href="#icecream-city">انواع بستنی‌های میهن</a>
+        <a href="#icecream-city">انواع نوشیدنی‌های میهن</a>
+      </div>
+
+      <div>
+        <h3>میهن</h3>
+        <a href="#about">درباره میهن</a>
+        <a href="#cercle">افتخارات و استانداردها</a>
+        <a href="#brands">برندهای خانواده میهن</a>
+        <a href="#campaign">قرعه‌کشی‌های میهن</a>
+        <a href="#recipes">آشپزی با میهن</a>
+      </div>
+
+      <div>
+        <h3>سایر بخش‌ها</h3>
+        <a href="#brands">برندهای زیرمجموعه</a>
+        <a href="#distribution">پخش سراسری</a>
+        <a href="#contact">ارتباط با شرکت</a>
+        <a href="#contact">قوانین و حریم خصوصی</a>
+      </div>
+    </div>
+
+    <div class="mihan-footer-bottom container-wide">
+
+      <span>طراحی و پیاده‌سازی: <strong> مهشادحسینی تبار <br>MAHSHAD HOSSIENI TABAR</strong></span>
+    </div>
+  </footer>
+  <button id="backToTop"
+    class="fixed bottom-5 left-5 z-40 hidden h-12 w-12 rounded-full bg-blue-600 text-2xl text-white shadow-lg"
+    aria-label="بازگشت به بالا">↑</button>
+  <div id="modal" class="fixed inset-0 z-[70] hidden items-center justify-center bg-slate-950/60 p-4" role="dialog"
+    aria-modal="true" aria-labelledby="modalTitle">
+    <div class="w-full max-w-md rounded-3xl bg-white p-6 text-slate-800 shadow-2xl">
+      <div class="flex items-center justify-between">
+        <h3 id="modalTitle" class="text-xl font-black">جزئیات</h3><button id="modalClose"
+          class="rounded-full bg-slate-100 px-3 py-1 text-xl" aria-label="بستن">×</button>
+      </div>
+      <p id="modalText" class="mt-5 leading-8 text-slate-600"></p><button id="modalOk"
+        class="mt-6 w-full rounded-full bg-blue-600 py-3 font-bold text-white"></button>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11.2.10/swiper-bundle.min.js"></script>
+
+  <script src="./assets/js/script.js" defer></script>
+  <script src="./assets/js/finishing-touches.js" defer></script>
+  <script src="./assets/js/globe.js" defer></script>
+</body>
+
+</html>

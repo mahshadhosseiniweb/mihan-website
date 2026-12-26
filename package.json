@@ -1,0 +1,15 @@
+{
+  "name": "mihan-food-recreation",
+  "version": "4.0.0",
+  "private": true,
+  "description": "Tailwind CSS 4 و JavaScript",
+  "scripts": {
+    "dev": "npx @tailwindcss/cli -i ./assets/css/tailwind.css -o ./assets/css/output.css --watch",
+    "build": "npx @tailwindcss/cli -i ./assets/css/tailwind.css -o ./assets/css/output.css --minify",
+    "check": "node --check ./assets/js/script.js && node --check ./assets/js/finishing-touches.js && node --check ./assets/js/globe.js"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}
